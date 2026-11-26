@@ -1,0 +1,105 @@
+
+/* Cài đặt chung */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f1f5ed;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    color: #333;
+}
+
+/* Header */
+header {
+    background-color: #52734d;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+h1 {
+    font-size: 32px;
+}
+
+header p {
+    font-size: 16px;
+}
+
+/* Nội dung */
+main {
+    padding: 20px;
+    text-align: center;
+}
+
+h2 {
+    color: #365b40;
+}
+
+main > p {
+    font-size: 17px;
+    line-height: 1.5;
+}
+
+/* Các thẻ động vật */
+.animal {
+    display: inline-block;
+    vertical-align: top;
+    width: 100%;
+    margin: 5px 0;
+    padding: 10px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px #ccc;
+}
+
+.animal img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    display: block;
+    border-radius: 8px;
+}
+
+.animal p {
+    font-size: 18px;
+    font-weight: bold;
+    color: #365b40;
+}
+
+/* Hiệu ứng */
+.animal:hover {
+    transform: translateY(-5px);
+    transition: 0.3s;
+}
+
+/* Footer */
+footer {
+    background-color: #52734d;
+    text-align: center;
+    padding: 20px;
+}
+
+footer a {
+    color: white;
+    text-decoration: none;
+}
+
+/* Máy tính bảng */
+@media screen and (min-width: 772px) {
+    .animal {
+        width: 45%;
+    }
+
+    .animal img {
+        max-height: 30vh;
+    }
+}
+
+/* Màn hình lớn */
+@media screen and (min-width: 998px) {
+    .animal {
+        width: 30%;
+    }
+}
